@@ -1,6 +1,41 @@
 # 天天英语 · 今晚聊五分钟
 **Five minutes together · Free bilingual cards for parents**
 
+## 早餐小店
+
+双手托着想象中的盘子，轮流当店员。
+
+**What would you like for breakfast?**<br>
+早餐想吃什么？
+
+点开一项 / Tap a choice
+
+<details>
+<summary><strong>Toast · 吐司</strong></summary>
+
+**回答**　I'd like some toast.<br>
+我想吃吐司。
+
+**接话**　Here you go. It's nice and warm!<br>
+给你，还热乎呢！
+
+</details>
+
+<details>
+<summary><strong>An egg · 鸡蛋</strong></summary>
+
+**回答**　I'd like an egg, please.<br>
+我想要一个鸡蛋。
+
+**接话**　One egg, coming right up!<br>
+一个鸡蛋，马上来！
+
+</details>
+
+**换角色**　孩子问或指，家长答。
+
+---
+
 **[手机直接读 · 4 页 PDF，免解压 / Read on your phone](Sample-Mobile-v1.pdf?raw=1)**
 
 **打印版 / Print at home**　[A4 PDF](Cards-A4.pdf?raw=1)　·　[US Letter PDF](Cards-Letter.pdf?raw=1)
