@@ -1,30 +1,31 @@
 # 天天英语 · 今晚聊五分钟
-**Five minutes together · Free printable conversation cards**
+**Five minutes together · Free bilingual cards for parents**
 
-两张中英场景卡和两张玩法卡，一页就能开始。今晚开一家早餐小店，明晚一起编睡前故事。给成年家长使用，无需应用。
+**[手机直接读 · 4 页 PDF，免解压 / Read on your phone](Sample-Mobile-v1.pdf?raw=1)**
 
-Two bilingual scenes and two play guides on one page. Run a pretend breakfast café tonight and make up a bedtime story tomorrow. Designed for parents. No app needed.
+**打印版 / Print at home**　[A4 PDF](Cards-A4.pdf?raw=1)　·　[US Letter PDF](Cards-Letter.pdf?raw=1)
 
-## 选一种纸张 / Choose one paper size
+三份 PDF 都有「早餐小店」和「睡前故事」。用手机或纸卡，任选一种就能玩。
 
-- [A4 纸样 · A4 PDF](Cards-A4.pdf?raw=1)
-- [美式信纸纸样 · US Letter PDF](Cards-Letter.pdf?raw=1)
+All three PDFs include Breakfast Café and Bedtime Story. Choose the format that suits you.
 
-两份内容相同。点选文件后保存 PDF。如果出现预览，请点下载图标。
+## 手机上怎么玩 / On your phone
 
-The content is identical. Save the PDF. If a preview opens, use the download icon.
+保存 PDF 后，用手机自带的阅读器打开。第 1 页看开场，第 2 页选难度。点页脚选场景，或直接翻到**第 3 页「早餐小店」**、**第 4 页「睡前故事」**。
+
+Save the PDF and open it in your phone’s PDF viewer. Page 1 shows how to start. Page 2 offers three ways to respond. Tap a scene in the footer or turn to **page 3 for Breakfast Café** or **page 4 for Bedtime Story**.
 
 ## 打印和裁切 / Print and cut
 
-用对应纸型，黑白单面打印，选择实际大小（100%）。量一量页脚的线，应为 20 毫米。由成人沿外框与中间虚线裁开，留下两张玩法卡。
+按纸张选 A4 或美式信纸。如果看到预览，点下载图标保存。黑白单面打印，选择实际大小（100%）。页脚的线应为 20 毫米。请成人沿虚线裁开，保留两张场景卡和两张玩法卡。
 
-Match the paper size and print single-sided in black and white at actual size (100%). The line at the bottom should measure 20 mm. An adult can cut along the dashed border and center lines. Keep both play guides.
+Choose A4 or US Letter to match your paper. If a preview opens, use the download icon to save the PDF. Print single-sided in black and white at actual size (100%). The line at the bottom should measure 20 mm. An adult can cut along the dashed lines to make two scene cards and two play guides.
 
 ## 一轮怎么玩 / Play one round
 
 1. **开场 · 30 秒**　选一张场景卡。家长先指左图，自问自答演一遍。
    **Start · 30 seconds**　Pick a scene. Point to the picture on the left and model both parts.
-2. **轮流选图 · 2 分钟**　读出问题，稍等几秒。孩子可指图、说短语或说整句。按所选图片读同一栏的接话。
+2. **轮流选图 · 2 分钟**　读出问题，稍等几秒。孩子可指图、说短语或说整句。按所选图片读对应的接话。
    **Take turns · 2 minutes**　Ask the question and wait. A point, a short phrase or a sentence all work. Use the follow-up for the picture your child picks.
 3. **交换角色 · 2 分钟**　孩子问或指图，家长来答。试试另一幅图。
    **Switch roles · 2 minutes**　Let your child ask or point. Answer and try the other picture.
