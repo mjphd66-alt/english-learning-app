@@ -8,6 +8,9 @@
 **What would you like for breakfast?**<br>
 早餐想吃什么？
 
+**还没选？** 等几秒。可点开吐司，自己演「回答」和「接话」，也可跳过。<br>
+**选好了？** 指一下、说一个词或用中文都行。点开那一项，直接读「接话」。
+
 点开一项 / Tap a choice
 
 <details>
@@ -43,6 +46,8 @@
 三份 PDF 都有「早餐小店」和「睡前故事」。用手机或纸卡，任选一种就能玩。
 
 All three PDFs include Breakfast Café and Bedtime Story. Choose the format that suits you.
+
+玩「睡前故事」也一样。没选可先演小猫或跳过。只说「小兔」，就接 **Look at those long ears!**（瞧那对长耳朵！）
 
 ## 手机上怎么玩 / On your phone
 
